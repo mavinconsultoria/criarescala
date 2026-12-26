@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Medição (GA4 + Clarity) com Consent Mode v2 data-analytics="mavin-v1" -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+  (function(){ try { if (localStorage.getItem('criarescala_cookie_consent') === 'accepted') gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'}); } catch(e){} })();
+</script>
+<script>
+/* GA4 e Clarity carregados na primeira interação ou 5 s após o carregamento, para não atrasar a página. */
+(function(w,d){
+  var done=false;
+  function load(){
+    if(done) return; done=true;
+    var g=d.createElement('script'); g.async=true; g.src='https://www.googletagmanager.com/gtag/js?id=G-2L3P5YF5HM'; d.head.appendChild(g);
+    gtag('js', new Date()); gtag('config', 'G-2L3P5YF5HM');
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(w,d,"clarity","script","z8ddnrsilw");
+    var ok=false; try{ ok = localStorage.getItem('criarescala_cookie_consent')==='accepted'; }catch(e){}
+    w.clarity('consentv2',{ad_Storage: ok?'granted':'denied', analytics_Storage: ok?'granted':'denied'});
+    ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){ w.removeEventListener(e,load,{passive:true}); });
+  }
+  ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){ w.addEventListener(e,load,{passive:true,once:true}); });
+  w.addEventListener('load',function(){ setTimeout(load,5000); });
+  /* cliques em WhatsApp, telefone e e-mail viram eventos de conversão */
+  d.addEventListener('click',function(ev){
+    var a=ev.target.closest && ev.target.closest('a[href]'); if(!a) return;
+    var h=a.getAttribute('href')||'', n=null;
+    if(/wa\.me|whatsapp/i.test(h)) n='click_whatsapp'; else if(/^tel:/i.test(h)) n='click_telefone'; else if(/^mailto:/i.test(h)) n='click_email';
+    if(n) gtag('event', n, {link_url:h, page_path:location.pathname});
+  }, true);
+})(window,document);
+</script>
+<!-- Fim da medição -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qual o melhor aplicativo de escala de trabalho? | Criar Escala</title>
+<meta name="description" content="Para montar a escala, para o funcionário ver os plantões ou para bater ponto: cada uso pede um tipo de aplicativo. Veja como escolher.">
+<link rel="canonical" href="https://criarescala.com.br/blog/melhor-aplicativo-de-escala-de-trabalho">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Criar Escala">
+<meta property="og:title" content="Qual o melhor aplicativo de escala de trabalho?">
+<meta property="og:description" content="Para montar a escala, para o funcionário ver os plantões ou para bater ponto: cada uso pede um tipo de aplicativo. Veja como escolher.">
+<meta property="og:url" content="https://criarescala.com.br/blog/melhor-aplicativo-de-escala-de-trabalho">
+<meta property="og:image" content="https://criarescala.com.br/og.png">
+<meta property="article:published_time" content="2026-12-25">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/assets/style.css">
+<style>
+  .tabela-escala{overflow-x:auto;margin:8px 0 26px;-webkit-overflow-scrolling:touch}
+  .tabela-escala table{border-collapse:collapse;width:100%;min-width:520px;font-size:.88rem;background:#fff}
+  .tabela-escala th,.tabela-escala td{border:1px solid var(--linha);padding:8px 10px;text-align:center}
+  .tabela-escala th{background:var(--azul-claro);font-weight:700}
+  .tabela-escala td:first-child,.tabela-escala th:first-child{text-align:left;font-weight:700}
+  .tabela-escala td.folga{background:var(--areia);color:var(--cinza)}
+  .tabela-escala caption{caption-side:bottom;text-align:left;font-size:.8rem;color:var(--cinza);padding-top:8px}
+  .tabela-escala tbody th{background:#fff}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Qual o melhor aplicativo de escala de trabalho?", "description": "Para montar a escala, para o funcionário ver os plantões ou para bater ponto: cada uso pede um tipo de aplicativo. Veja como escolher.", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "pt-BR", "author": {"@type": "Organization", "name": "Criar Escala", "url": "https://criarescala.com.br"}, "publisher": {"@type": "Organization", "name": "Criar Escala", "logo": {"@type": "ImageObject", "url": "https://criarescala.com.br/apple-touch-icon.png"}}, "mainEntityOfPage": "https://criarescala.com.br/blog/melhor-aplicativo-de-escala-de-trabalho"}</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="/blog/" class="wm">criar<span class="lime">escala</span><span class="seg">blog</span></a>
+    <nav class="nav-links">
+      <a href="/blog/" class="navlink">Blog</a>
+      <a href="/?utm_source=blog_criarescala&amp;utm_medium=nav" class="btn btn-primary" data-cta="cotacao" data-cta-label="nav">Criar minha escala grátis</a>
+    </nav>
+  </div>
+</header>
+
+<article class="post">
+  <div class="wrap-narrow">
+    <p class="post-meta">Gestão de equipes · 25 dez 2026 · 2 min de leitura</p>
+    <h1>Qual o melhor aplicativo de escala de trabalho?</h1>
+    <p class="dek">Para montar a escala, para o funcionário ver os plantões ou para bater ponto: cada uso pede um tipo de aplicativo. Veja como escolher.</p>
+    <div class="byline">Equipe Criar Escala</div>
+    <div class="post-hero"><img src="/blog/assets/covers/gestao-equipes.svg" alt="Ilustração: Qual o melhor aplicativo de escala de trabalho?" width="800" height="400"></div>
+    <div class="post-body">
+      <p>Depende de quem vai usar. Quem organiza a equipe precisa de um aplicativo que monte a escala. Quem trabalha em turnos precisa de um calendário para ver os próprios plantões. Quem controla horas precisa de um sistema de ponto. São três ferramentas diferentes, e escolher a errada é o erro mais comum.</p>
+      <h2>Escolha pelo uso</h2>
+      <div class="tabela-escala" tabindex="0" role="region" aria-label="Tabela"><table><thead><tr><th scope="col">Você quer</th><th scope="col">Procure</th><th scope="col">Confira</th></tr></thead><tbody><tr><th scope="row">Montar a escala da equipe</th><td>Gerador de escala</td><td>Se ele distribui folgas e mostra dias descobertos</td></tr><tr><th scope="row">Ver os seus plantões</th><td>Calendário de turnos</td><td>Se avisa antes do turno e aceita trocas</td></tr><tr><th scope="row">Registrar entrada e saída</th><td>Sistema de ponto</td><td>Se atende às regras do Ministério do Trabalho</td></tr><tr><th scope="row">Avisar a equipe</th><td>Grupo de mensagens</td><td>Se a última versão da escala fica clara</td></tr></tbody></table></div>
+      <h2>Precisa instalar?</h2>
+      <p>Nem sempre. Um site que abre bem no celular faz o mesmo trabalho e evita que cada pessoa tenha que baixar algo. A instalação ajuda quando o funcionário precisa receber avisos ou bater ponto pelo aparelho.</p>
+      <div class="cta-inline"><div class="txt"><strong>Quer a escala do mês pronta?</strong><span>A Criar Escala distribui os turnos e as folgas da sua equipe. Grátis.</span></div><a href="/?utm_source=blog_criarescala&amp;utm_medium=inline&amp;utm_campaign=melhor-aplicativo-de-escala-de-trabalho" class="btn btn-ghost" data-cta="cotacao" data-cta-label="inline-melhor-aplicativo-de-escala-de-trabalho">Montar minha escala</a></div>
+      <h2>5 perguntas antes de escolher</h2>
+      <ol><li>O plano grátis tem limite de pessoas ou de meses?</li><li>Ele já segue a regra das duas folgas e das 42 horas?</li><li>Dá para exportar a escala?</li><li>Quais dados dos funcionários ele guarda?</li><li>Se eu parar de usar, consigo levar o histórico?</li></ol>
+      <h2>Onde a Criar Escala entra</h2>
+      <p>A Criar Escala é nossa e atende o primeiro caso: montar a escala da equipe. É grátis, abre no navegador do celular e exporta em PDF e Excel, pedindo um contato na hora de baixar. Ela não bate ponto e não é um calendário pessoal de plantões. Se é disso que você precisa, escolha outra ferramenta.</p>
+      <p>Para comparar opções sem custo, veja <a href="/blog/melhor-site-para-montar-escala-de-trabalho-gratis">qual o melhor site para montar escala grátis</a>.</p>
+      <div class="callout"><strong>Importante:</strong> este conteúdo é informativo e não é parecer jurídico. A convenção ou o acordo coletivo da sua categoria pode ter regra própria: confirme com o departamento pessoal ou com um advogado trabalhista.</div>
+      <div class="related"><h4>Continue lendo</h4><div class="related-links"><a href="/blog/como-fazer-escala-de-trabalho-com-4-pessoas">Como fazer uma escala de trabalho com 4 pessoas?</a><a href="/blog/modelo-de-escala-de-trabalho-5x2">Como fazer escala de trabalho 5x2? Modelo pronto e planilha grátis</a><a href="/blog/fim-da-escala-6x1-o-que-muda-para-as-equipes">Fim da escala 6x1: o que muda e quando começa a valer?</a></div></div>
+    </div>
+  </div>
+</article>
+
+<section class="section">
+  <div class="wrap">
+    <div class="strip-cta">
+      <div>
+        <h3>Quer montar a escala da sua equipe?</h3>
+        <p>Na Criar Escala você monta a escala do mês com a sua equipe e exporta em Excel ou PDF. Sistema 100% grátis, uma solução da Mavin Seguros.</p>
+      </div>
+      <a href="/?utm_source=blog_criarescala&amp;utm_medium=strip&amp;utm_campaign=melhor-aplicativo-de-escala-de-trabalho" class="btn btn-primary" data-cta="cotacao" data-cta-label="strip-melhor-aplicativo-de-escala-de-trabalho">Gerar minha escala grátis</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="wm">criar<span class="lime">escala</span></div>
+        <p>Sistema gratuito para montar a escala do mês da sua equipe, já com a nova regra de jornada.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Navegue</h5>
+        <a href="/blog/">Blog</a>
+        <a href="/">Criar minha escala</a>
+        <a href="https://mavinseguros.com.br/privacidade/">Política de privacidade</a>
+      </div>
+      <div class="foot-col">
+        <h5>Quem faz</h5>
+        <a href="https://mavinseguros.com.br">Mavin Seguros</a>
+        <a href="mailto:contato@mavinseguros.com.br">contato@mavinseguros.com.br</a>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p class="legal-txt">Criar Escala é uma solução da Mavin. MAVIN CONSULTORIA &amp; CORRETAGEM DE SEGUROS LTDA · CNPJ 68.132.516/0001-23 · R. Adelino Leal Nunes, 279, Novo Mundo, Curitiba/PR. Conteúdo informativo, sem validade jurídica: confirme com um advogado trabalhista ou com o departamento pessoal da sua contabilidade.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/blog/assets/site.js"></script>
+<!-- Banner de consentimento de cookies (LGPD) -->
+<style>
+  #an-cookie-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;background:#111827;color:#F9FAFB;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25);padding:10px 12px 10px 16px;display:flex;align-items:center;gap:12px;font-family:inherit;font-size:12px;line-height:1.4;transition:transform .3s ease,opacity .3s ease}
+  #an-cookie-bar.an-hidden{transform:translateY(20px);opacity:0;pointer-events:none}
+  #an-cookie-bar a{color:inherit;text-decoration:underline;opacity:.9}
+  #an-cookie-bar .an-t{flex:1;opacity:.88}
+  #an-cookie-bar .an-a{display:flex;gap:6px;flex-shrink:0}
+  #an-cookie-bar button{font-family:inherit;font-weight:700;font-size:12px;padding:7px 12px;border-radius:8px;border:none;cursor:pointer;white-space:nowrap}
+  #an-cookie-no{background:rgba(127,127,127,.18);color:inherit;font-weight:600}
+  #an-cookie-ok{background:#5B3DF5;color:#fff}
+  @media(max-width:480px){#an-cookie-bar{flex-direction:column;align-items:stretch;text-align:left}#an-cookie-bar .an-a{justify-content:flex-end}}
+</style>
+<div id="an-cookie-bar" class="an-hidden" role="dialog" aria-label="Consentimento de cookies">
+  <div class="an-t">Usamos cookies para medir e melhorar o uso do site. <a href="https://criarescala.com.br/privacidade/">Política de privacidade</a></div>
+  <div class="an-a"><button id="an-cookie-no" type="button">Recusar</button><button id="an-cookie-ok" type="button">Aceitar</button></div>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('an-cookie-bar'), k='criarescala_cookie_consent', s=null;
+  try{ s=localStorage.getItem(k); }catch(e){}
+  if(!s) bar.classList.remove('an-hidden');
+  function done(v){ try{ localStorage.setItem(k,v); }catch(e){} bar.classList.add('an-hidden'); }
+  document.getElementById('an-cookie-ok').addEventListener('click',function(){
+    gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});
+    if(window.clarity) clarity('consentv2',{ad_Storage:'granted',analytics_Storage:'granted'});
+    done('accepted');
+  });
+  document.getElementById('an-cookie-no').addEventListener('click',function(){ done('rejected'); });
+})();
+</script>
+</body>
+</html>
