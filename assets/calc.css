@@ -1,0 +1,43 @@
+/* Calculadoras e páginas de gerador (usa as cores de /blog/assets/style.css) */
+.pg{padding:44px 0 20px}
+.pg h1{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;letter-spacing:-.03em;line-height:1.14;text-wrap:balance}
+.pg .dek{margin-top:14px;font-size:1.05rem;color:var(--cinza);max-width:62ch}
+.calc{background:#fff;border:1px solid var(--linha);border-radius:16px;margin:28px 0 8px;overflow:hidden}
+.calc form{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;padding:24px}
+.calc .cheio{grid-column:1/-1}
+.calc label,.calc legend{display:block;font-size:.9rem;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.calc .dica{display:block;font-size:.82rem;color:var(--cinza);margin-top:6px;line-height:1.45}
+.calc input,.calc select{width:100%;min-height:48px;padding:10px 12px;border:1px solid #8A97A3;border-radius:10px;background:#fff;font:inherit;font-size:1rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.calc input:focus-visible,.calc select:focus-visible,.pg a:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+.calc input[aria-invalid=true]{border-color:#B3261E}
+.calc fieldset{border:0;min-width:0}
+.calc .semanas{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.calc .semanas label{font-size:.82rem;font-weight:600;color:var(--cinza)}
+.calc .linha{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+.calc .linha input{width:22px;min-height:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--azul)}
+.calc .erro{color:#B3261E;font-size:.85rem;font-weight:600;min-height:0}
+.res{background:var(--azul-claro);padding:22px 24px;border-top:1px solid var(--linha)}
+.res .tot{font-size:.95rem;font-weight:700}
+.res .tot output{display:block;font-size:clamp(2rem,6vw,2.7rem);font-weight:800;letter-spacing:-.03em;line-height:1.15;color:var(--azul-escuro);font-variant-numeric:tabular-nums}
+.res dl{margin-top:14px;display:grid;gap:8px}
+.res dl div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #D9D3FB;padding-top:8px;font-size:.95rem}
+.res dd{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.tab{overflow-x:auto;margin:8px 0 26px;-webkit-overflow-scrolling:touch}
+.tab table{border-collapse:collapse;width:100%;font-size:.88rem;background:#fff}
+.tab.larga table{min-width:640px}
+.tab th,.tab td{border:1px solid var(--linha);padding:9px 10px;text-align:center;font-variant-numeric:tabular-nums}
+.tab th{background:var(--azul-claro);font-weight:700}
+.tab td:first-child,.tab th:first-child{text-align:left;font-weight:700}
+.tab td.folga{background:var(--areia);color:#4F5F6E}
+.tab caption{caption-side:bottom;text-align:left;font-size:.82rem;color:var(--cinza);padding-top:8px}
+.acao{margin:26px 0 8px;display:flex;flex-wrap:wrap;gap:12px}
+.acao .btn{font-size:.95rem;padding:14px 24px;white-space:normal}
+.acao+.post-body,.calc+.post-body{margin-top:8px}
+.fontes{font-size:.85rem;color:var(--cinza)}
+.fontes a{text-decoration:underline}
+@media(max-width:620px){
+  .calc form{grid-template-columns:1fr;padding:20px 18px}
+  .res{padding:20px 18px}
+  .calc .semanas{grid-template-columns:repeat(2,1fr)}
+  .acao .btn{width:100%;justify-content:center;text-align:center}
+}

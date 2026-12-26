@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Medição (GA4 + Clarity) com Consent Mode v2 data-analytics="mavin-v1" -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+  (function(){ try { if (localStorage.getItem('criarescala_cookie_consent') === 'accepted') gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'}); } catch(e){} })();
+</script>
+<script>
+/* GA4 e Clarity carregados na primeira interação ou 5 s após o carregamento, para não atrasar a página. */
+(function(w,d){
+  var done=false;
+  function load(){
+    if(done) return; done=true;
+    var g=d.createElement('script'); g.async=true; g.src='https://www.googletagmanager.com/gtag/js?id=G-2L3P5YF5HM'; d.head.appendChild(g);
+    gtag('js', new Date()); gtag('config', 'G-2L3P5YF5HM');
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(w,d,"clarity","script","z8ddnrsilw");
+    var ok=false; try{ ok = localStorage.getItem('criarescala_cookie_consent')==='accepted'; }catch(e){}
+    w.clarity('consentv2',{ad_Storage: ok?'granted':'denied', analytics_Storage: ok?'granted':'denied'});
+    ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){ w.removeEventListener(e,load,{passive:true}); });
+  }
+  ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){ w.addEventListener(e,load,{passive:true,once:true}); });
+  w.addEventListener('load',function(){ setTimeout(load,5000); });
+  /* cliques em WhatsApp, telefone e e-mail viram eventos de conversão */
+  d.addEventListener('click',function(ev){
+    var a=ev.target.closest && ev.target.closest('a[href]'); if(!a) return;
+    var h=a.getAttribute('href')||'', n=null;
+    if(/wa\.me|whatsapp/i.test(h)) n='click_whatsapp'; else if(/^tel:/i.test(h)) n='click_telefone'; else if(/^mailto:/i.test(h)) n='click_email';
+    if(n) gtag('event', n, {link_url:h, page_path:location.pathname});
+  }, true);
+})(window,document);
+</script>
+<!-- Fim da medição -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora de DSR sobre horas extras | Criar Escala</title>
+<meta name="description" content="Calcule o reflexo das horas extras no DSR pela regra de 1/6 por semana, da Portaria MTE 2.041/2026. Grátis e sem cadastro.">
+<link rel="canonical" href="https://criarescala.com.br/calculadora-dsr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Criar Escala">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Calculadora de DSR sobre horas extras">
+<meta property="og:description" content="Calcule o reflexo das horas extras no DSR pela regra de 1/6 por semana, da Portaria MTE 2.041/2026. Grátis e sem cadastro.">
+<meta property="og:url" content="https://criarescala.com.br/calculadora-dsr/">
+<meta property="og:image" content="https://criarescala.com.br/og.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/assets/style.css">
+<link rel="stylesheet" href="/assets/calc.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de DSR sobre horas extras", "url": "https://criarescala.com.br/calculadora-dsr/", "description": "Calcule o reflexo das horas extras no DSR pela regra de 1/6 por semana, da Portaria MTE 2.041/2026. Grátis e sem cadastro.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "publisher": {"@type": "Organization", "name": "Criar Escala", "url": "https://criarescala.com.br/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Criar Escala", "item": "https://criarescala.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Calculadora de DSR sobre horas extras", "item": "https://criarescala.com.br/calculadora-dsr/"}]}]</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="/" class="wm" aria-label="Criar Escala, início">criar<span class="lime">escala</span></a>
+    <nav class="nav-links">
+      <a href="/blog/" class="navlink">Blog</a>
+      <a href="/?utm_source=criarescala&amp;utm_medium=nav&amp;utm_campaign=calculadora-dsr" class="btn btn-primary" data-cta="cotacao" data-cta-label="nav-calculadora-dsr">Criar minha escala grátis</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pg">
+  <div class="wrap-narrow">
+    <h1>Calculadora de DSR sobre horas extras</h1>
+    <p class="dek">Usa a regra de um sexto por semana, da Portaria MTE 2.041/2026. Troque os números do exemplo pelos seus.</p>
+    <section class="calc" aria-label="Calculadora"><form data-calc="dsr" novalidate><div class=""><label for="salario">Salário mensal (R$)</label><input id="salario" name="salario" type="text" inputmode="decimal" autocomplete="off" value="2.200" aria-describedby="salario-erro"><span class="erro" id="salario-erro" role="alert"></span></div><div><label for="divisor">Jornada da semana</label><select id="divisor" name="divisor"><option value="210" selected>42 horas (divisor 210)</option><option value="200">40 horas (divisor 200)</option><option value="180">36 horas (divisor 180)</option><option value="220">44 horas, até 15/12/2026 (divisor 220)</option></select><span class="erro" id="divisor-erro" role="alert"></span></div><div class="cheio"><label for="adicional">Adicional da hora extra (%)</label><input id="adicional" name="adicional" type="text" inputmode="decimal" autocomplete="off" value="50" aria-describedby="adicional-dica adicional-erro"><span class="dica" id="adicional-dica">O mínimo é 50%.</span><span class="erro" id="adicional-erro" role="alert"></span></div><fieldset class="cheio" aria-describedby="sem-erro sem-dica"><legend>Horas extras em cada semana</legend><div class="semanas"><div><label for="s1">Semana 1</label><input id="s1" name="s1" type="text" inputmode="decimal" autocomplete="off" value="2"></div><div><label for="s2">Semana 2</label><input id="s2" name="s2" type="text" inputmode="decimal" autocomplete="off" value="2"></div><div><label for="s3">Semana 3</label><input id="s3" name="s3" type="text" inputmode="decimal" autocomplete="off" value="2"></div><div><label for="s4">Semana 4</label><input id="s4" name="s4" type="text" inputmode="decimal" autocomplete="off" value="2"></div><div><label for="s5">Semana 5</label><input id="s5" name="s5" type="text" inputmode="decimal" autocomplete="off" value="0"></div></div><span class="dica" id="sem-dica">Use vírgula para meia hora: 1,5. Deixe em zero a semana em que a pessoa perdeu o DSR por falta sem justificativa.</span><span class="erro" id="sem-erro" role="alert"></span></fieldset></form><div class="res" aria-live="polite"><p class="tot">DSR sobre as horas extras<output data-r="dsr">R$ 20,95</output></p><dl><div><dt>Valor de cada hora extra</dt><dd data-r="extra">R$ 15,71</dd></div><div><dt>Horas extras do mês</dt><dd data-r="total">R$ 125,71</dd></div><div><dt>Horas extras mais DSR</dt><dd data-r="soma">R$ 146,67</dd></div></dl></div></section>
+    <div class="post-body">
+      <h2>Como a conta é feita</h2>
+      <p>O reflexo é um sexto do valor das horas extras habituais de cada semana, contada de segunda a domingo. Exemplo: R$ 120,00 de horas extras na semana geram R$ 20,00 de DSR. A regra está no art. 11, § 7º, da Portaria MTE 2.041/2026 (<a class="inline-link" href="https://www.bsgestaopublica.com.br/portaria-mte-no-2-041-de-19-de-novembro-de-2026/">transcrição da portaria</a>).</p>
+      <h2>Por que não usar mais dias úteis e domingos</h2>
+      <p>A conta antiga dividia as horas extras pelos dias úteis do mês e multiplicava pelos domingos e feriados. Com 2 folgas por semana, ela daria outro resultado. A portaria diz que os 2 dias de repouso valem, juntos, um dia de trabalho.</p>
+      <p>Há sindicatos que discordam e defendem uma conta maior, como mostra o <a class="inline-link" href="https://www.extraclasse.org.br/politica/2026/11/portaria-diz-que-segundo-dia-de-folga-nao-entra-no-calculo-do-descanso-semanal-remunerado/">Extra Classe</a>. Se a convenção da categoria traz outra regra, siga a convenção.</p>
+      <h2>Dúvidas comuns</h2>
+      <ul>
+      <li><strong>Mensalista tem direito?</strong> Sim. O salário já paga o repouso, mas não o reflexo das horas extras habituais.</li>
+      <li><strong>Hora extra de uma vez só entra?</strong> A regra fala em horas extras habituais. Uma hora extra isolada, em geral, não gera reflexo.</li>
+      <li><strong>A falta tira o DSR?</strong> A falta sem justificativa tira o pagamento do repouso daquela semana (art. 12 da portaria).</li>
+      </ul>
+      <p>Comissão e outras parcelas variáveis não entram nesta calculadora. Veja também <a class="inline-link" href="/blog/dsr-descanso-semanal-remunerado">o guia do DSR com 2 folgas por semana</a>.</p>
+      <div class="cta-inline">
+        <div class="txt"><strong>Cada pessoa tem as 2 folgas da semana?</strong><span>Monte a escala do mês e confira. Grátis.</span></div>
+        <a href="/?utm_source=criarescala&amp;utm_medium=pagina&amp;utm_campaign=calculadora-dsr" class="btn btn-ghost" data-cta="cotacao" data-cta-label="calculadora-dsr">Montar minha escala</a>
+      </div>
+
+      <div class="callout"><strong>Importante:</strong> é uma simulação, sem validade jurídica. A convenção da categoria pode ter regra própria. Confirme com um advogado trabalhista ou com o departamento pessoal da sua contabilidade.</div>
+      <div class="related">
+        <h4>Veja também</h4>
+        <div class="related-links">
+          <a href="/calculadora-hora-extra/">Calculadora de hora extra</a>
+          <a href="/calculadora-adicional-noturno/">Calculadora de adicional noturno</a>
+          <a href="/calculadora">Calculadora de custo do funcionário</a>
+          <a href="/escala-5x2/">Gerador de escala 5x2</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="wm">criar<span class="lime">escala</span></div>
+        <p>Sistema gratuito para montar a escala do mês da sua equipe, já com a nova regra de jornada.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Navegue</h5>
+        <a href="/blog/">Blog</a>
+        <a href="/">Criar minha escala</a>
+        <a href="/calculadora-hora-extra/">Calculadora de hora extra</a>
+        <a href="https://mavinseguros.com.br/privacidade/">Política de privacidade</a>
+      </div>
+      <div class="foot-col">
+        <h5>Quem faz</h5>
+        <a href="https://mavinseguros.com.br">Mavin Seguros</a>
+        <a href="mailto:contato@mavinseguros.com.br">contato@mavinseguros.com.br</a>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p class="legal-txt">Criar Escala é uma solução da Mavin. MAVIN CONSULTORIA &amp; CORRETAGEM DE SEGUROS LTDA · CNPJ 68.132.516/0001-23 · R. Adelino Leal Nunes, 279, Novo Mundo, Curitiba/PR. Conteúdo informativo, sem validade jurídica: confirme com um advogado trabalhista ou com o departamento pessoal da sua contabilidade.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/blog/assets/site.js"></script>
+<script src="/assets/calc.js"></script>
+<!-- Banner de consentimento de cookies (LGPD) -->
+<style>
+  #an-cookie-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;background:#111827;color:#F9FAFB;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25);padding:10px 12px 10px 16px;display:flex;align-items:center;gap:12px;font-family:inherit;font-size:12px;line-height:1.4;transition:transform .3s ease,opacity .3s ease}
+  #an-cookie-bar.an-hidden{transform:translateY(20px);opacity:0;pointer-events:none}
+  #an-cookie-bar a{color:inherit;text-decoration:underline;opacity:.9}
+  #an-cookie-bar .an-t{flex:1;opacity:.88}
+  #an-cookie-bar .an-a{display:flex;gap:6px;flex-shrink:0}
+  #an-cookie-bar button{font-family:inherit;font-weight:700;font-size:12px;padding:7px 12px;border-radius:8px;border:none;cursor:pointer;white-space:nowrap}
+  #an-cookie-no{background:rgba(127,127,127,.18);color:inherit;font-weight:600}
+  #an-cookie-ok{background:#5B3DF5;color:#fff}
+  @media(max-width:480px){#an-cookie-bar{flex-direction:column;align-items:stretch;text-align:left}#an-cookie-bar .an-a{justify-content:flex-end}}
+</style>
+<div id="an-cookie-bar" class="an-hidden" role="dialog" aria-label="Consentimento de cookies">
+  <div class="an-t">Usamos cookies para medir e melhorar o uso do site. <a href="https://criarescala.com.br/privacidade/">Política de privacidade</a></div>
+  <div class="an-a"><button id="an-cookie-no" type="button">Recusar</button><button id="an-cookie-ok" type="button">Aceitar</button></div>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('an-cookie-bar'), k='criarescala_cookie_consent', s=null;
+  try{ s=localStorage.getItem(k); }catch(e){}
+  if(!s) bar.classList.remove('an-hidden');
+  function done(v){ try{ localStorage.setItem(k,v); }catch(e){} bar.classList.add('an-hidden'); }
+  document.getElementById('an-cookie-ok').addEventListener('click',function(){
+    gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});
+    if(window.clarity) clarity('consentv2',{ad_Storage:'granted',analytics_Storage:'granted'});
+    done('accepted');
+  });
+  document.getElementById('an-cookie-no').addEventListener('click',function(){ done('rejected'); });
+})();
+</script>
+</body>
+</html>
